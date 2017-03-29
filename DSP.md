@@ -1,3 +1,6 @@
+Nahrazeno Ulozistem souboru na OneDriveu Fandy
+ (odkaz vedle)
+
 
 
 
